@@ -131,9 +131,8 @@ use separate engine instances per chain when trust differs across chains.
 
 Programmatic signing policies exist — sign-safe's difference is being offline, stdlib-only, and keyless, sitting between an agent's decision and its signer:
 
-- [sign-safe-skill](https://github.com/lrafasouza/sign-safe-skill) — an existing offline Solana signing gate with a `sign-safe` CLI; this is a naming collision to resolve before public release.
 - [Clef](https://geth.ethereum.org/docs/tools/clef/rules) (Go Ethereum) — external signer with rule-based attestations; a local signer-guardian, not an embeddable Python library.
-- [Coinbase CDP policy engine](https://docs.cdp.coinbase.com/api-reference/v2/rest-api/policy-engine/update-a-policy) and [Turnkey policies](https://docs.turnkey.com/features/policies/language) — hosted signer-side policy engines; Turnkey's rules can match EIP-712 and EIP-7702 fields. Powerful, but bound to their custody infrastructure.
+- [Coinbase CDP policy engine](https://github.com/coinbase/cdp-sdk/blob/main/python/README.md#update-a-policy) and [Turnkey policies](https://docs.turnkey.com/features/policies/language) — hosted signer-side policy engines; Turnkey's rules can match EIP-712 and EIP-7702 fields. Powerful, but bound to their custody infrastructure.
 - [Uniswap permit2-sdk](https://github.com/Uniswap/sdks/tree/main/sdks/permit2-sdk) — constructs, validates and hashes permit data; a builder/validator, not a configurable signing-policy engine.
 - [eip7702-revoker](https://github.com/Serge693/eip7702-revoker) and similar CLIs — remediation tools for an existing delegation; sign-safe evaluates the payload before it is signed.
 - [sign-safe-skill](https://github.com/lrafasouza/sign-safe-skill) (lrafasouza) — an offline signing-time review CLI for **Solana** payloads with a similar verdict idea; different chain and runtime, and the origin of this package's name collision — credit where due.
